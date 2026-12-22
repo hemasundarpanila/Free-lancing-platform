@@ -1,0 +1,123 @@
+/* ProjectData.css - Acid Void Design System */
+
+.project-data-page {
+    min-height: calc(100vh - 80px);
+    padding: var(--space-lg) var(--space-md);
+    position: relative;
+}
+
+.project-data-container-single {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+.project-main-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+/* Project Info Card */
+.project-info-card .project-description {
+    margin-bottom: var(--space-md);
+}
+
+.project-info-card .project-description p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+.project-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: var(--space-md);
+    padding-top: var(--space-md);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.meta-item label {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--text-tertiary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: var(--space-xs);
+}
+
+.meta-item .budget-value {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--accent-lime);
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.skill-tag {
+    background: rgba(204, 255, 0, 0.1);
+    color: var(--accent-lime);
+    border: 1px solid rgba(204, 255, 0, 0.3);
+    padding: 0.35rem 0.85rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+/* Action Cards (Proposal/Submission) */
+.action-card form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.action-card .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-md);
+}
+
+.success-message {
+    text-align: center;
+    padding: var(--space-lg);
+    background: rgba(0, 255, 136, 0.1);
+    border: 1px solid rgba(0, 255, 136, 0.3);
+    border-radius: 12px;
+}
+
+.success-message p {
+    color: var(--accent-success);
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Loading State */
+.loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50vh;
+    color: var(--text-tertiary);
+    font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .project-data-page {
+        padding: var(--space-md) var(--space-sm);
+    }
+
+    .action-card .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .project-meta-grid {
+        grid-template-columns: 1fr;
+    }
+}

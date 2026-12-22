@@ -1,0 +1,61 @@
+/* 
+  Design System: "Acid Void" / Human Interface 
+  Aesthetic: Dark, Sophisticated, Textural, Intentional
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+
+:root {
+  /* --- Palette --- */
+  /* Using Oklch for perceptible uniform colors if supported, but falling back to HSL for broad compatibility */
+  
+  /* Backgrounds */
+  --surface-void: #0a0a0a;       /* Deepest black/grey */
+  --surface-depth: #121212;      /* Slightly lighter for cards */
+  --surface-elevated: #1e1e1e;   /* Hover states */
+  --surface-noise: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+
+  /* Typography Colors */
+  --text-primary: #ededed;
+  --text-secondary: #a1a1a1;
+  --text-tertiary: #525252;
+  
+  /* Accents */
+  --accent-lime: #ccff00;        /* "Acid" lime for calls to action */
+  --accent-lime-dim: #b3e600;
+  --accent-purple: #7000ff;      /* Deep electric purple for depth */
+  --accent-error: #ff3333;
+  --accent-success: #00ff88;
+
+  /* --- Typography --- */
+  --font-sans: 'Outfit', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+
+  --h1: 700 4.5rem/1.1 var(--font-serif);   /* Display Landing */
+  --h2: 600 3rem/1.2 var(--font-serif);     /* Section Headers */
+  --h3: 500 2rem/1.3 var(--font-sans);      /* Card Titles */
+  --body-lg: 300 1.25rem/1.6 var(--font-sans);  /* Lead text */
+  --body-base: 400 1rem/1.6 var(--font-sans);   /* Regular text */
+  --label: 500 0.875rem/1.2 var(--font-sans);   /* Labels, buttons */
+
+  /* --- Spacing --- */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 8rem;
+
+  /* --- Animation --- */
+  --ease-out-expo: cubic-bezier(0.19, 1, 0.22, 1);
+  --ease-elastic: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Light Mode Support (Inverted but keeping the vibe) */
+@media (prefers-color-scheme: light) {
+  /* For now, we are enforcing Dark Mode as the primary "Acid Void" aesthetic.
+     Unless user asks for light mode explicitly, we stick to the mandate of "Sophisticated Dark".
+     If we needed light mode:
+     --surface-void: #f4f4f4;
+     --text-primary: #121212;
+  */
+}

@@ -1,0 +1,94 @@
+/* MyProjects.css - Acid Void Design System */
+
+.my-projects-page {
+    min-height: calc(100vh - 80px);
+    padding: var(--space-lg) var(--space-md);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.my-projects-page .projects-header {
+    margin-bottom: var(--space-lg);
+}
+
+.my-projects-page .projects-header h1 {
+    font: var(--h2);
+    color: var(--text-primary);
+    margin-bottom: var(--space-xs);
+}
+
+.my-projects-page .projects-header p {
+    color: var(--text-tertiary);
+    margin: 0;
+}
+
+/* Projects Grid */
+.projects-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+/* My Project Card */
+.my-project-card {
+    cursor: pointer;
+    transition: all 0.3s var(--ease-out-expo);
+}
+
+.my-project-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent-lime);
+}
+
+.my-project-card .title-area h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.my-project-card .title-area p {
+    font-size: 0.8rem;
+    color: var(--text-tertiary);
+    margin: 0;
+}
+
+.my-project-card .project-description {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.my-project-card .project-card-footer {
+    margin-top: var(--space-md);
+}
+
+.my-project-card .budget-tag {
+    color: var(--accent-lime);
+}
+
+/* Empty State */
+.empty-state-card {
+    text-align: center;
+}
+
+.empty-state-card p {
+    margin-bottom: var(--space-md);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .my-projects-page {
+        padding: var(--space-md) var(--space-sm);
+    }
+
+    .my-projects-page .projects-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-sm);
+    }
+}

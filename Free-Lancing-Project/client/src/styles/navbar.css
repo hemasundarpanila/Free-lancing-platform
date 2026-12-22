@@ -1,0 +1,64 @@
+/* navbar.css */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem var(--space-md);
+    background: rgba(10, 10, 10, 0.8);
+    /* surface-void with opacity */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: transform 0.3s ease;
+}
+
+.navbar h3 {
+    font: var(--h3);
+    font-size: 1.5rem;
+    /* Slightly smaller for nav */
+    margin: 0;
+    background: linear-gradient(to right, var(--text-primary), var(--text-secondary));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    cursor: pointer;
+}
+
+.nav-options {
+    display: flex;
+    gap: var(--space-md);
+    align-items: center;
+}
+
+.nav-options p {
+    margin: 0;
+    font: var(--label);
+    cursor: pointer;
+    color: var(--text-secondary);
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.nav-options p:hover {
+    color: var(--accent-lime);
+    text-shadow: 0 0 8px rgba(204, 255, 0, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 1rem;
+    }
+
+    .nav-options {
+        gap: var(--space-sm);
+    }
+
+    .nav-options p {
+        font-size: 0.75rem;
+    }
+}

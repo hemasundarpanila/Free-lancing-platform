@@ -1,0 +1,141 @@
+/* authenticate.css */
+.AuthenticatePage {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-md);
+    background: var(--surface-void);
+    /* Already on body but safe to enforce */
+}
+
+/* Navbar override for Auth page */
+.auth-navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 2rem var(--space-md);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+.auth-navbar h3 {
+    font: var(--h3);
+    margin: 0;
+    cursor: pointer;
+}
+
+.auth-navbar p {
+    cursor: pointer;
+    color: var(--text-secondary);
+    transition: color 0.3s ease;
+}
+
+.auth-navbar p:hover {
+    color: var(--accent-lime);
+}
+
+/* Auth Card Container */
+.auth-container {
+    width: 100%;
+    max-width: 450px;
+    background: rgba(18, 18, 18, 0.8);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    padding: var(--space-lg) var(--space-md);
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 50px 100px -20px rgba(0, 0, 0, 0.5);
+    animation: fadeUp 0.8s var(--ease-out-expo);
+}
+
+.authForm h2 {
+    font: var(--h2);
+    font-size: 2.5rem;
+    margin-bottom: var(--space-md);
+    text-align: center;
+    color: var(--text-primary);
+}
+
+.authFormInputs {
+    margin-bottom: var(--space-md);
+}
+
+/* Select Styling */
+.form-select {
+    width: 100%;
+    padding: 1rem 1.25rem;
+    background: var(--surface-depth);
+    color: var(--text-primary);
+    border: 1px solid var(--text-tertiary);
+    border-radius: 8px;
+    margin-bottom: var(--space-md);
+    font: var(--body-base);
+    cursor: pointer;
+    outline: none;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    transition: all 0.3s ease;
+    /* Custom Arrow */
+    background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23ccff00%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 0.65rem auto;
+}
+
+.form-select:hover {
+    border-color: var(--text-secondary);
+}
+
+.form-select:focus {
+    border-color: var(--accent-lime);
+    box-shadow: 0 0 0 3px rgba(204, 255, 0, 0.1);
+}
+
+/* Style options for dark theme */
+.form-select option {
+    background: var(--surface-depth);
+    color: var(--text-primary);
+    padding: 0.75rem 1rem;
+}
+
+.form-select option:hover,
+.form-select option:checked {
+    background: var(--accent-lime);
+    color: var(--surface-void);
+}
+
+.auth-switch {
+    margin-top: var(--space-md);
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.auth-switch span {
+    color: var(--accent-lime);
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.auth-switch span:hover {
+    color: var(--text-primary);
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,40 @@
+/* newProject.css - Acid Void Design System */
+
+.new-project-page {
+    min-height: calc(100vh - 80px);
+    padding: var(--space-lg) var(--space-md);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+}
+
+.new-project-card {
+    width: 100%;
+    max-width: 700px;
+}
+
+.new-project-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.new-project-form .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-md);
+}
+
+@media (max-width: 600px) {
+    .new-project-form .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+.new-project-form .form-actions {
+    margin-top: var(--space-md);
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--space-sm);
+}

@@ -1,0 +1,81 @@
+/* freelancer.css */
+.freelancer-home {
+    padding: var(--space-lg) var(--space-md);
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.home-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-md);
+    margin-bottom: var(--space-lg);
+}
+
+/* Specific Card overrides if needed, generic 'card' usage in JSX handles most */
+.stat-card {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.stat-card h4 {
+    font: var(--h3);
+    font-size: 1.5rem;
+    color: var(--text-secondary);
+    margin-bottom: var(--space-xs);
+}
+
+.stat-card p {
+    font: var(--h2);
+    color: var(--text-primary);
+    margin: var(--space-sm) 0;
+}
+
+.freelancer-details {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.freelancer-details-data span {
+    display: block;
+    margin-bottom: var(--space-md);
+}
+
+.freelancer-details-data h4 {
+    color: var(--accent-lime);
+    margin-bottom: var(--space-xs);
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-xs);
+    margin-top: var(--space-sm);
+}
+
+.skill {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--accent-lime);
+    color: var(--accent-lime);
+    padding: 0.5em 1em;
+    border-radius: 999px;
+    font: var(--label);
+    font-size: 0.75rem;
+    margin: 0;
+}
+
+.freelancer-details-update {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.update-actions {
+    margin-top: var(--space-md);
+    display: flex;
+    justify-content: flex-end;
+}

@@ -1,0 +1,104 @@
+/* MyApplications.css - Acid Void Design System */
+
+.user-applications-page {
+    min-height: calc(100vh - 80px);
+}
+
+.user-applications-page .page-header {
+    margin-bottom: var(--space-lg);
+}
+
+.user-applications-page .page-header h1 {
+    font: var(--h2);
+    color: var(--text-primary);
+    margin-bottom: var(--space-xs);
+}
+
+/* Applications Stack */
+.applications-stack {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+/* Application Card */
+.application-card .row {
+    margin: 0;
+}
+
+.application-card .col-md-7,
+.application-card .col-md-5,
+.application-card .col-md-6 {
+    padding: var(--space-md);
+}
+
+.application-card .meta-label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-tertiary);
+}
+
+.application-card h3,
+.application-card h4 {
+    color: var(--text-primary);
+    margin-bottom: var(--space-xs);
+}
+
+/* Skill Badge */
+.skill-badge {
+    background: rgba(204, 255, 0, 0.1);
+    color: var(--accent-lime);
+    border: 1px solid rgba(204, 255, 0, 0.3);
+    font-size: 0.7rem;
+    font-weight: 500;
+}
+
+/* Proposal Side */
+.proposal-text-preview {
+    background: rgba(0, 0, 0, 0.2);
+    padding: var(--space-sm);
+    border-radius: 8px;
+    border-left: 3px solid var(--accent-lime);
+}
+
+.proposal-meta .value {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+/* Background for proposal side */
+.bg-surface-depth {
+    background: var(--surface-depth) !important;
+}
+
+.rounded-end {
+    border-radius: 0 12px 12px 0 !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .application-card .row {
+        flex-direction: column;
+    }
+
+    .application-card .col-md-7,
+    .application-card .col-md-5,
+    .application-card .col-md-6 {
+        width: 100%;
+        border-right: none !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .application-card .col-md-5:last-child,
+    .application-card .col-md-6:last-child {
+        border-bottom: none;
+    }
+
+    .rounded-end {
+        border-radius: 0 0 12px 12px !important;
+    }
+}

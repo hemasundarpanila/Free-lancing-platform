@@ -1,0 +1,76 @@
+/* Input.css */
+.input-group {
+    position: relative;
+    margin-bottom: var(--space-md);
+    width: 100%;
+}
+
+.input-field {
+    width: 100%;
+    padding: 1rem 0;
+    font: var(--body-base);
+    color: var(--text-primary);
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid var(--text-tertiary);
+    outline: none;
+    transition: border-color 0.3s var(--ease-out-expo);
+    border-radius: 0;
+    caret-color: var(--accent-lime);
+}
+
+.input-field::placeholder {
+    color: transparent;
+}
+
+/* Floating Label */
+.input-label {
+    position: absolute;
+    top: 1rem;
+    left: 0;
+    font: var(--body-base);
+    color: var(--text-secondary);
+    pointer-events: none;
+    transition: 0.3s var(--ease-out-expo);
+    transform-origin: left top;
+}
+
+/* Focus & Active States */
+.input-field:focus,
+.input-field:not(:placeholder-shown) {
+    border-bottom-color: var(--accent-lime);
+}
+
+.input-field:focus~.input-label,
+.input-field:not(:placeholder-shown)~.input-label {
+    transform: translateY(-1.4rem) scale(0.8);
+    color: var(--accent-lime);
+}
+
+/* Fix for Chrome/Edge Autofill Background */
+/* This forces the background to stay dark/transparent-looking by casting a heavy shadow */
+.input-field:-webkit-autofill,
+.input-field:-webkit-autofill:hover,
+.input-field:-webkit-autofill:focus,
+.input-field:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 30px var(--surface-void) inset !important;
+    -webkit-text-fill-color: var(--text-primary) !important;
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Error State */
+.input-group.error .input-field {
+    border-bottom-color: var(--accent-error);
+}
+
+.input-group.error .input-label {
+    color: var(--accent-error);
+}
+
+.input-error-msg {
+    display: block;
+    margin-top: 0.5rem;
+    font: var(--label);
+    color: var(--accent-error);
+    font-size: 0.75rem;
+}

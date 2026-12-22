@@ -1,0 +1,285 @@
+@import './styles/design-system.css';
+
+/* --- Reset & Base --- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background-color: var(--surface-void);
+  background-image: var(--surface-noise);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* --- Typography Defaults --- */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  font-weight: inherit;
+}
+
+h1 {
+  font: var(--h1);
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font: var(--h2);
+  letter-spacing: -0.01em;
+}
+
+h3 {
+  font: var(--h3);
+}
+
+p {
+  font: var(--body-base);
+  margin-bottom: var(--space-sm);
+  max-width: 65ch;
+  /* Readable line length */
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+/* --- Utilities --- */
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+}
+
+.text-gradient {
+  background: linear-gradient(to right, #fff, #999);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.accent-text {
+  color: var(--accent-lime);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface-void);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--surface-elevated);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-tertiary);
+}
+
+/* --- Global Select Styling --- */
+.status-select-minimal {
+  background: var(--surface-depth);
+  color: var(--text-primary);
+  border: 1px solid var(--text-tertiary);
+  border-radius: 8px;
+  padding: 0.75rem 2.5rem 0.75rem 1rem;
+  font: var(--body-base);
+  font-size: 0.9rem;
+  cursor: pointer;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  transition: all 0.3s ease;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23ccff00%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 0.6rem auto;
+}
+
+.status-select-minimal:hover {
+  border-color: var(--text-secondary);
+}
+
+.status-select-minimal:focus {
+  border-color: var(--accent-lime);
+  box-shadow: 0 0 0 3px rgba(204, 255, 0, 0.1);
+}
+
+.status-select-minimal option {
+  background: var(--surface-depth);
+  color: var(--text-primary);
+  padding: 0.75rem 1rem;
+}
+
+/* --- Status Badges --- */
+.status-badge,
+.status-pill {
+  display: inline-block;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.status-badge.available,
+.status-pill.available {
+  background: rgba(0, 255, 136, 0.15);
+  color: var(--accent-success);
+  border: 1px solid rgba(0, 255, 136, 0.3);
+}
+
+.status-badge.assigned,
+.status-pill.assigned {
+  background: rgba(204, 255, 0, 0.15);
+  color: var(--accent-lime);
+  border: 1px solid rgba(204, 255, 0, 0.3);
+}
+
+.status-badge.completed,
+.status-pill.completed {
+  background: rgba(112, 0, 255, 0.15);
+  color: var(--accent-purple);
+  border: 1px solid rgba(112, 0, 255, 0.3);
+}
+
+.status-badge.pending,
+.status-pill.pending {
+  background: rgba(255, 200, 0, 0.15);
+  color: #ffc800;
+  border: 1px solid rgba(255, 200, 0, 0.3);
+}
+
+.status-badge.accepted,
+.status-pill.accepted {
+  background: rgba(0, 255, 136, 0.15);
+  color: var(--accent-success);
+  border: 1px solid rgba(0, 255, 136, 0.3);
+}
+
+.status-badge.rejected,
+.status-pill.rejected {
+  background: rgba(255, 51, 51, 0.15);
+  color: var(--accent-error);
+  border: 1px solid rgba(255, 51, 51, 0.3);
+}
+
+/* --- Ambient Light Effect --- */
+.ambient-light {
+  position: fixed;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, rgba(204, 255, 0, 0.08), transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* --- Text Utilities --- */
+.text-secondary {
+  color: var(--text-secondary) !important;
+}
+
+.text-tertiary {
+  color: var(--text-tertiary) !important;
+}
+
+.text-accent {
+  color: var(--accent-lime) !important;
+}
+
+.text-success {
+  color: var(--accent-success) !important;
+}
+
+.bg-surface-depth {
+  background: var(--surface-depth) !important;
+}
+
+.bg-surface-void {
+  background: var(--surface-void) !important;
+}
+
+/* --- Global Form Inputs --- */
+.input-group {
+  position: relative;
+  margin-bottom: var(--space-md);
+}
+
+.input-field {
+  width: 100%;
+  padding: 1.25rem 1rem 0.75rem;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid var(--text-tertiary);
+  color: var(--text-primary);
+  font: var(--body-base);
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.input-field:focus {
+  border-color: var(--accent-lime);
+}
+
+.input-field:focus+.input-label,
+.input-field:not(:placeholder-shown)+.input-label {
+  transform: translateY(-1.5rem) scale(0.8);
+  color: var(--accent-lime);
+}
+
+.input-label {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  color: var(--text-tertiary);
+  font: var(--body-base);
+  pointer-events: none;
+  transition: all 0.3s ease;
+  transform-origin: left;
+}
+
+/* --- Form Layouts --- */
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-md);
+}
+
+.form-actions {
+  display: flex;
+  gap: var(--space-sm);
+  justify-content: flex-end;
+  margin-top: var(--space-md);
+}

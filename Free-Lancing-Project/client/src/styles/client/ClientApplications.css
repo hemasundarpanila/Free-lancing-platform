@@ -1,0 +1,133 @@
+/* ClientApplications.css - Acid Void Design System */
+
+.client-applications-page {
+    min-height: calc(100vh - 80px);
+}
+
+.client-applications-page .page-header {
+    margin-bottom: var(--space-lg);
+}
+
+.client-applications-page .page-header h1 {
+    font: var(--h2);
+    color: var(--text-primary);
+    margin-bottom: var(--space-xs);
+}
+
+.filter-wrapper {
+    min-width: 250px;
+}
+
+.filter-wrapper label {
+    display: block;
+    margin-bottom: var(--space-xs);
+}
+
+/* Applications Stack */
+.applications-stack {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+/* Application Card - uses same base as MyApplications */
+.application-card .row {
+    margin: 0;
+}
+
+.application-card .col-md-6 {
+    padding: var(--space-md);
+}
+
+.application-card .meta-label,
+.application-card label.text-tertiary {
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-tertiary);
+}
+
+.application-card h3 {
+    font-size: 1.25rem;
+    color: var(--text-primary);
+    margin-bottom: var(--space-xs);
+}
+
+/* Proposal Content */
+.proposal-content {
+    background: rgba(0, 0, 0, 0.2);
+    padding: var(--space-sm);
+    border-radius: 8px;
+    border-left: 3px solid var(--accent-lime);
+}
+
+/* Proposal Stats */
+.proposal-stats label {
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.proposal-stats .h5 {
+    margin: 0;
+}
+
+/* Action Buttons */
+.action-btns {
+    display: flex;
+    gap: var(--space-sm);
+    flex-wrap: wrap;
+}
+
+/* Border utilities */
+.border-end {
+    border-right: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.border-top {
+    border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.border-dark {
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.border-opacity-25 {
+    --bs-border-opacity: 0.25;
+}
+
+.border-opacity-10 {
+    --bs-border-opacity: 0.1;
+}
+
+/* Background for proposal side */
+.bg-surface-depth {
+    background: var(--surface-depth) !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .client-applications-page .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-md);
+    }
+
+    .filter-wrapper {
+        width: 100%;
+    }
+
+    .application-card .row {
+        flex-direction: column;
+    }
+
+    .application-card .col-md-6 {
+        width: 100%;
+        border-right: none !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .application-card .col-md-6:last-child {
+        border-bottom: none;
+    }
+}

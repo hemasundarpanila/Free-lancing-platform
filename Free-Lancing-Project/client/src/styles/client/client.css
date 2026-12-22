@@ -1,0 +1,121 @@
+/* client.css - Acid Void Design System */
+
+.client-projects-page {
+    min-height: calc(100vh - 80px);
+    padding: var(--space-lg) var(--space-md);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.client-projects-list {
+    width: 100%;
+}
+
+.client-projects-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-lg);
+    flex-wrap: wrap;
+    gap: var(--space-md);
+}
+
+.client-projects-header h3 {
+    font: var(--h3);
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.client-projects-header .status-select {
+    min-width: 200px;
+}
+
+/* Projects Grid */
+.projects-grid {
+    display: grid;
+    gap: var(--space-md);
+}
+
+/* Listed Project Card (using Card component) */
+.listed-project {
+    cursor: pointer;
+    transition: all 0.3s var(--ease-out-expo);
+}
+
+.listed-project:hover {
+    transform: translateY(-4px);
+}
+
+/* Project Card Header */
+.project-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--space-md);
+}
+
+.project-card-header h4 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+/* Project Description */
+.project-description-preview {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin: var(--space-sm) 0;
+}
+
+.project-date {
+    font-size: 0.8rem;
+    color: var(--text-tertiary);
+    margin: var(--space-xs) 0 var(--space-sm);
+}
+
+/* Project Card Footer */
+.project-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: var(--space-sm);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin-top: var(--space-sm);
+}
+
+.project-card-footer .budget {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--accent-lime);
+}
+
+/* No Projects State */
+.no-projects {
+    text-align: center;
+    color: var(--text-tertiary);
+    padding: var(--space-xl) 0;
+    font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .client-projects-page {
+        padding: var(--space-md) var(--space-sm);
+    }
+
+    .client-projects-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .client-projects-header .status-select {
+        width: 100%;
+    }
+}

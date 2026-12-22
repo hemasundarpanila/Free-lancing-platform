@@ -1,0 +1,130 @@
+/* ProjectWorking.css - Acid Void Design System */
+
+.project-working-page {
+    min-height: calc(100vh - 80px);
+}
+
+/* Working Layout - Single Column Centered */
+.working-layout-single {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.working-main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+/* Project Detail Card */
+.project-detail-card .project-desc {
+    color: var(--text-secondary);
+    line-height: 1.7;
+    margin-bottom: var(--space-md);
+}
+
+.project-meta-row {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: var(--space-lg);
+    padding-top: var(--space-md);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.meta-block label {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--text-tertiary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: var(--space-xs);
+}
+
+.meta-block .h5 {
+    margin: 0;
+}
+
+.tag-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.skill-pill {
+    background: rgba(204, 255, 0, 0.1);
+    color: var(--accent-lime);
+    border: 1px solid rgba(204, 255, 0, 0.3);
+    padding: 0.35rem 0.85rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+/* Delivery Card */
+.delivery-card .submission-details {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.submission-links .link-item label {
+    display: block;
+    margin-bottom: var(--space-xs);
+}
+
+.submission-links a {
+    word-break: break-all;
+}
+
+.submission-description {
+    border-radius: 8px;
+}
+
+.status-success {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.action-row {
+    display: flex;
+    gap: var(--space-sm);
+}
+
+.action-row .flex-grow-1 {
+    flex: 1;
+}
+
+.no-submission {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+}
+
+/* Loading State */
+.loading-state {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50vh;
+    color: var(--text-tertiary);
+    font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .project-working-page {
+        padding: var(--space-md) var(--space-sm);
+    }
+
+    .project-meta-row {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+
+    .action-row {
+        flex-direction: column;
+    }
+}

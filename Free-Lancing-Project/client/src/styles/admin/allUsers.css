@@ -1,0 +1,69 @@
+/* allUsers.css - Acid Void Design System */
+
+.all-users-page {
+    min-height: calc(100vh - 80px);
+    padding: var(--space-lg) var(--space-md);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.all-users-page h3 {
+    font: var(--h2);
+    color: var(--text-primary);
+    margin-bottom: var(--space-lg);
+}
+
+.all-users {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: var(--space-md);
+}
+
+.user {
+    background: var(--surface-depth);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: var(--space-md);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-sm);
+    transition: all 0.3s var(--ease-out-expo);
+}
+
+.user:hover {
+    border-color: rgba(204, 255, 0, 0.3);
+    transform: translateY(-2px);
+}
+
+.user span {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.user span b {
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-tertiary);
+    margin: 0;
+}
+
+.user span p {
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    margin: 0;
+    word-break: break-all;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .all-users {
+        grid-template-columns: 1fr;
+    }
+
+    .user {
+        grid-template-columns: 1fr;
+    }
+}

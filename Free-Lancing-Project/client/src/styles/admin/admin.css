@@ -1,0 +1,50 @@
+/* admin.css */
+.admin-page {
+    padding: var(--space-lg) var(--space-md);
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.admin-header {
+    margin-bottom: var(--space-lg);
+    text-align: center;
+}
+
+.admin-header h2 {
+    font: var(--h2);
+    color: var(--text-primary);
+}
+
+.home-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--space-md);
+}
+
+/* Stat Card Styling (reusing Card component logic via CSS classes if needed) */
+.admin-stat-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    height: 100%;
+    justify-content: space-between;
+}
+
+.admin-stat-card h4 {
+    font: var(--h3);
+    color: var(--text-secondary);
+    font-size: 1.25rem;
+    margin-bottom: var(--space-xs);
+}
+
+.admin-stat-card p {
+    font: var(--h1);
+    font-size: 3rem;
+    margin: var(--space-sm) 0;
+    color: var(--accent-lime);
+}
+
+.admin-action-btn {
+    width: 100%;
+}
